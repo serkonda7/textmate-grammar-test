@@ -9,7 +9,7 @@
         "chalk": "~6.0.1",
         "commander": "~15.0.0",
         "vscode-oniguruma": "~2.0.1",
-        "vscode-textmate": "~9.3.2",
+        "vscode-textmate": "~9.4.0",
       },
       "devDependencies": {
         "@biomejs/biome": "2.5.15",
@@ -96,6 +96,6 @@
 
     "vscode-oniguruma": ["vscode-oniguruma@2.0.1", "", {}, "sha512-poJU8iHIWnC3vgphJnrLZyI3YdqRlR27xzqDmpPXYzA93R4Gk8z7T6oqDzDoHjoikA2aS82crdXFkjELCdJsjQ=="],
 
-    "vscode-textmate": ["vscode-textmate@9.3.2", "", {}, "sha512-n2uGbUcrjhUEBH16uGA0TvUfhWwliFZ1e3+pTjrkim1Mt7ydB41lV08aUvsi70OlzDWp6X7Bx3w/x3fAXIsN0Q=="],
+    "vscode-textmate": ["vscode-textmate@9.4.0", "", {}, "sha512-Atz4eCs8R2fpF9hHVa6MwkmEL7YGvjlQBwCQuMxRuWArrO3O+Y/cTUYrA4UIM3bj4iR5IEHjN7anPeuszwu5MA=="],
   }
 }
