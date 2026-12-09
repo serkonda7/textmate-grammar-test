@@ -48,7 +48,7 @@
     "chalk": "~6.0.1",
     "commander": "~15.0.0",
     "vscode-oniguruma": "~2.0.1",
-    "vscode-textmate": "~9.3.2"
+    "vscode-textmate": "~9.4.0"
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.15",
